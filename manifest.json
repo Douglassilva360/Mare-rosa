@@ -1,1 +1,11 @@
-{"background_color":"#5b21b6","description":"Calendário do ciclo com fases da lua, dicas do dia, horóscopo e gravidez.","display":"standalone","icons":[{"purpose":"any","sizes":"192x192","src":"icon-192.png","type":"image/png"},{"purpose":"any","sizes":"512x512","src":"icon-512.png","type":"image/png"}],"lang":"pt-BR","name":"Maré Rosa","orientation":"portrait","scope":".","short_name":"Maré Rosa","start_url":".","theme_color":"#5b21b6"}
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "douglassilva360.github",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "douglassilva360.github",
+  "start_url": "/",
+  "theme_color": "#ffffff"
+}
